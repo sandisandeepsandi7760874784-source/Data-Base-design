@@ -1,0 +1,151 @@
+OrderItemID,OrderID,OrderDate,OrderStatus,OrderTotalAmount,CustomerID,CustomerName,CustomerEmail,Country,City,ProductID,ProductName,Category,Brand,Quantity,UnitPrice,LineTotal
+1,1,2024-01-13 00:00:00,Cancelled,139.97,18,Harper Moore,harper.moore18@example.com,Australia,Melbourne,18,Performance Athletic Shorts,Apparel,ActiveWear,2,34.99,69.98
+2,1,2024-01-13 00:00:00,Cancelled,139.97,18,Harper Moore,harper.moore18@example.com,Australia,Melbourne,30,Smart Fitness Tracker Band,Fitness,PulseTech,1,69.99,69.99
+3,2,2024-01-27 00:00:00,Pending,108.99,1,James Smith,james.smith1@example.com,USA,New York,29,Non-Slip Yoga Mat 6mm,Fitness,ZenFlow,1,29.99,29.99
+4,2,2024-01-27 00:00:00,Pending,108.99,1,James Smith,james.smith1@example.com,USA,New York,36,Polarized Sunglasses,Accessories,ChronoTime,1,79.0,79.0
+5,3,2024-02-09 00:00:00,Delivered,2558.98,24,Emily White,emily.white24@example.com,USA,New York,35,Minimalist Wrist Watch,Accessories,ChronoTime,1,159.0,159.0
+6,3,2024-02-09 00:00:00,Delivered,2558.98,24,Emily White,emily.white24@example.com,USA,New York,1,ProBook 15 Laptop,Electronics,TechCorp,2,1199.99,2399.98
+7,4,2024-02-26 00:00:00,Processing,639.74,22,Abigail Perez,abigail.perez22@example.com,India,Bangalore,11,Portable Bluetooth Speaker,Audio,SoundBass,4,79.95,319.8
+8,4,2024-02-26 00:00:00,Processing,639.74,22,Abigail Perez,abigail.perez22@example.com,India,Bangalore,27,Memory Foam Mattress Topper,Home & Kitchen,ComfortSleep,2,119.99,239.98
+9,4,2024-02-26 00:00:00,Processing,639.74,22,Abigail Perez,abigail.perez22@example.com,India,Bangalore,32,Resistance Bands Set,Fitness,ZenFlow,4,19.99,79.96
+10,5,2024-03-11 00:00:00,Delivered,2075.95,25,Michael Harris,michael.harris25@example.com,USA,Los Angeles,4,Smartphone Lite,Electronics,MobileOne,4,499.0,1996.0
+11,5,2024-03-11 00:00:00,Delivered,2075.95,25,Michael Harris,michael.harris25@example.com,USA,Los Angeles,11,Portable Bluetooth Speaker,Audio,SoundBass,1,79.95,79.95
+12,6,2024-03-24 00:00:00,Pending,1679.89,25,Michael Harris,michael.harris25@example.com,USA,Los Angeles,25,Robot Vacuum Cleaner,Home & Kitchen,CleanHome,3,279.99,839.97
+13,6,2024-03-24 00:00:00,Pending,1679.89,25,Michael Harris,michael.harris25@example.com,USA,Los Angeles,17,Waterproof Hiking Boots,Apparel,ActiveWear,4,139.99,559.96
+14,6,2024-03-24 00:00:00,Pending,1679.89,25,Michael Harris,michael.harris25@example.com,USA,Los Angeles,30,Smart Fitness Tracker Band,Fitness,PulseTech,4,69.99,279.96
+15,7,2024-04-04 00:00:00,Delivered,518.97,11,William Hernandez,william.hernandez11@example.com,UK,Edinburgh,10,True Wireless Earbuds,Audio,SoundBass,2,119.99,239.98
+16,7,2024-04-04 00:00:00,Delivered,518.97,11,William Hernandez,william.hernandez11@example.com,UK,Edinburgh,13,Gaming Headset 7.1 Surround,Audio,AcousticPro,1,89.99,89.99
+17,7,2024-04-04 00:00:00,Delivered,518.97,11,William Hernandez,william.hernandez11@example.com,UK,Edinburgh,19,Wool Blend Winter Coat,Apparel,UrbanStyle,1,189.0,189.0
+18,8,2024-04-22 00:00:00,Shipped,2445.99,10,Isabella Martinez,isabella.martinez10@example.com,UK,Manchester,21,Automatic Espresso Machine,Home & Kitchen,KitchenChef,1,449.99,449.99
+19,8,2024-04-22 00:00:00,Shipped,2445.99,10,Isabella Martinez,isabella.martinez10@example.com,UK,Manchester,4,Smartphone Lite,Electronics,MobileOne,4,499.0,1996.0
+20,9,2024-05-03 00:00:00,Shipped,220.89,6,Emma Garcia,emma.garcia6@example.com,Canada,Toronto,33,Hydration Sports Water Bottle,Fitness,ZenFlow,1,15.99,15.99
+21,9,2024-05-03 00:00:00,Shipped,220.89,6,Emma Garcia,emma.garcia6@example.com,Canada,Toronto,34,Genuine Leather Wallet,Accessories,LuxeCraft,1,45.0,45.0
+22,9,2024-05-03 00:00:00,Shipped,220.89,6,Emma Garcia,emma.garcia6@example.com,Canada,Toronto,11,Portable Bluetooth Speaker,Audio,SoundBass,2,79.95,159.9
+23,10,2024-05-15 00:00:00,Pending,2674.46,1,James Smith,james.smith1@example.com,USA,New York,5,"4K Ultra HD Smart TV 55""",Electronics,VisionMax,4,649.99,2599.96
+24,10,2024-05-15 00:00:00,Pending,2674.46,1,James Smith,james.smith1@example.com,USA,New York,16,Lightweight Running Jacket,Apparel,ActiveWear,1,74.5,74.5
+25,11,2024-05-30 00:00:00,Delivered,4070.5,24,Emily White,emily.white24@example.com,USA,New York,16,Lightweight Running Jacket,Apparel,ActiveWear,1,74.5,74.5
+26,11,2024-05-30 00:00:00,Delivered,4070.5,24,Emily White,emily.white24@example.com,USA,New York,3,Smartphone X Pro,Electronics,MobileOne,4,999.0,3996.0
+27,12,2024-06-12 00:00:00,Cancelled,1034.98,17,Lucas Taylor,lucas.taylor17@example.com,Australia,Sydney,34,Genuine Leather Wallet,Accessories,LuxeCraft,3,45.0,135.0
+28,12,2024-06-12 00:00:00,Cancelled,1034.98,17,Lucas Taylor,lucas.taylor17@example.com,Australia,Sydney,21,Automatic Espresso Machine,Home & Kitchen,KitchenChef,2,449.99,899.98
+29,13,2024-06-28 00:00:00,Processing,2368.93,6,Emma Garcia,emma.garcia6@example.com,Canada,Toronto,21,Automatic Espresso Machine,Home & Kitchen,KitchenChef,4,449.99,1799.96
+30,13,2024-06-28 00:00:00,Processing,2368.93,6,Emma Garcia,emma.garcia6@example.com,Canada,Toronto,16,Lightweight Running Jacket,Apparel,ActiveWear,2,74.5,149.0
+31,13,2024-06-28 00:00:00,Processing,2368.93,6,Emma Garcia,emma.garcia6@example.com,Canada,Toronto,17,Waterproof Hiking Boots,Apparel,ActiveWear,3,139.99,419.97
+32,14,2024-07-13 00:00:00,Cancelled,519.98,4,Olivia Brown,olivia.brown4@example.com,USA,Houston,30,Smart Fitness Tracker Band,Fitness,PulseTech,1,69.99,69.99
+33,14,2024-07-13 00:00:00,Cancelled,519.98,4,Olivia Brown,olivia.brown4@example.com,USA,Houston,21,Automatic Espresso Machine,Home & Kitchen,KitchenChef,1,449.99,449.99
+34,15,2024-07-26 00:00:00,Delivered,329.97,21,Oliver Lee,oliver.lee21@example.com,India,Mumbai,30,Smart Fitness Tracker Band,Fitness,PulseTech,1,69.99,69.99
+35,15,2024-07-26 00:00:00,Delivered,329.97,21,Oliver Lee,oliver.lee21@example.com,India,Mumbai,7,Wireless Mechanical Keyboard,Electronics,KeyMaster,2,129.99,259.98
+36,16,2024-08-07 00:00:00,Processing,687.94,21,Oliver Lee,oliver.lee21@example.com,India,Mumbai,33,Hydration Sports Water Bottle,Fitness,ZenFlow,3,15.99,47.97
+37,16,2024-08-07 00:00:00,Processing,687.94,21,Oliver Lee,oliver.lee21@example.com,India,Mumbai,17,Waterproof Hiking Boots,Apparel,ActiveWear,1,139.99,139.99
+38,16,2024-08-07 00:00:00,Processing,687.94,21,Oliver Lee,oliver.lee21@example.com,India,Mumbai,9,Noise-Canceling Headphones,Audio,SoundBass,2,249.99,499.98
+39,17,2024-08-22 00:00:00,Delivered,1195.98,20,Evelyn Martin,evelyn.martin20@example.com,Japan,Osaka,24,Stainless Steel Cookware Set,Home & Kitchen,CookMaster,2,219.99,439.98
+40,17,2024-08-22 00:00:00,Delivered,1195.98,20,Evelyn Martin,evelyn.martin20@example.com,Japan,Osaka,19,Wool Blend Winter Coat,Apparel,UrbanStyle,4,189.0,756.0
+41,18,2024-09-08 00:00:00,Delivered,248.97,5,Noah Jones,noah.jones5@example.com,USA,Seattle,35,Minimalist Wrist Watch,Accessories,ChronoTime,1,159.0,159.0
+42,18,2024-09-08 00:00:00,Delivered,248.97,5,Noah Jones,noah.jones5@example.com,USA,Seattle,20,Leather Casual Belt,Apparel,UrbanStyle,3,29.99,89.97
+43,19,2024-09-23 00:00:00,Delivered,639.96,25,Michael Harris,michael.harris25@example.com,USA,Los Angeles,7,Wireless Mechanical Keyboard,Electronics,KeyMaster,3,129.99,389.97
+44,19,2024-09-23 00:00:00,Delivered,639.96,25,Michael Harris,michael.harris25@example.com,USA,Los Angeles,9,Noise-Canceling Headphones,Audio,SoundBass,1,249.99,249.99
+45,20,2024-10-04 00:00:00,Cancelled,496.98,18,Harper Moore,harper.moore18@example.com,Australia,Melbourne,7,Wireless Mechanical Keyboard,Electronics,KeyMaster,2,129.99,259.98
+46,20,2024-10-04 00:00:00,Cancelled,496.98,18,Harper Moore,harper.moore18@example.com,Australia,Melbourne,36,Polarized Sunglasses,Accessories,ChronoTime,3,79.0,237.0
+47,21,2024-10-17 00:00:00,Delivered,616.98,17,Lucas Taylor,lucas.taylor17@example.com,Australia,Sydney,19,Wool Blend Winter Coat,Apparel,UrbanStyle,3,189.0,567.0
+48,21,2024-10-17 00:00:00,Delivered,616.98,17,Lucas Taylor,lucas.taylor17@example.com,Australia,Sydney,14,Classic Cotton T-Shirt,Apparel,UrbanStyle,2,24.99,49.98
+49,22,2024-11-04 00:00:00,Delivered,455.95,20,Evelyn Martin,evelyn.martin20@example.com,Japan,Osaka,17,Waterproof Hiking Boots,Apparel,ActiveWear,3,139.99,419.97
+50,22,2024-11-04 00:00:00,Delivered,455.95,20,Evelyn Martin,evelyn.martin20@example.com,Japan,Osaka,33,Hydration Sports Water Bottle,Fitness,ZenFlow,1,15.99,15.99
+51,22,2024-11-04 00:00:00,Delivered,455.95,20,Evelyn Martin,evelyn.martin20@example.com,Japan,Osaka,32,Resistance Bands Set,Fitness,ZenFlow,1,19.99,19.99
+52,23,2024-11-16 00:00:00,Delivered,2302.96,16,Amelia Thomas,amelia.thomas16@example.com,France,Lyon,28,Adjustable Dumbbell Set,Fitness,IronFit,1,199.99,199.99
+53,23,2024-11-16 00:00:00,Delivered,2302.96,16,Amelia Thomas,amelia.thomas16@example.com,France,Lyon,18,Performance Athletic Shorts,Apparel,ActiveWear,3,34.99,104.97
+54,23,2024-11-16 00:00:00,Delivered,2302.96,16,Amelia Thomas,amelia.thomas16@example.com,France,Lyon,3,Smartphone X Pro,Electronics,MobileOne,2,999.0,1998.0
+55,24,2024-11-30 00:00:00,Delivered,879.76,4,Olivia Brown,olivia.brown4@example.com,USA,Houston,17,Waterproof Hiking Boots,Apparel,ActiveWear,4,139.99,559.96
+56,24,2024-11-30 00:00:00,Delivered,879.76,4,Olivia Brown,olivia.brown4@example.com,USA,Houston,11,Portable Bluetooth Speaker,Audio,SoundBass,4,79.95,319.8
+57,25,2024-12-16 00:00:00,Delivered,1278.99,10,Isabella Martinez,isabella.martinez10@example.com,UK,Manchester,36,Polarized Sunglasses,Accessories,ChronoTime,1,79.0,79.0
+58,25,2024-12-16 00:00:00,Delivered,1278.99,10,Isabella Martinez,isabella.martinez10@example.com,UK,Manchester,1,ProBook 15 Laptop,Electronics,TechCorp,1,1199.99,1199.99
+59,26,2024-12-28 00:00:00,Delivered,4673.97,2,Sophia Johnson,sophia.johnson2@example.com,USA,Los Angeles,10,True Wireless Earbuds,Audio,SoundBass,3,119.99,359.97
+60,26,2024-12-28 00:00:00,Delivered,4673.97,2,Sophia Johnson,sophia.johnson2@example.com,USA,Los Angeles,35,Minimalist Wrist Watch,Accessories,ChronoTime,2,159.0,318.0
+61,26,2024-12-28 00:00:00,Delivered,4673.97,2,Sophia Johnson,sophia.johnson2@example.com,USA,Los Angeles,3,Smartphone X Pro,Electronics,MobileOne,4,999.0,3996.0
+62,27,2025-01-09 00:00:00,Delivered,1838.94,19,Henry Jackson,henry.jackson19@example.com,Japan,Tokyo,9,Noise-Canceling Headphones,Audio,SoundBass,3,249.99,749.97
+63,27,2025-01-09 00:00:00,Delivered,1838.94,19,Henry Jackson,henry.jackson19@example.com,Japan,Tokyo,3,Smartphone X Pro,Electronics,MobileOne,1,999.0,999.0
+64,27,2025-01-09 00:00:00,Delivered,1838.94,19,Henry Jackson,henry.jackson19@example.com,Japan,Tokyo,20,Leather Casual Belt,Apparel,UrbanStyle,3,29.99,89.97
+65,28,2025-01-24 00:00:00,Pending,632.95,3,Liam Williams,liam.williams3@example.com,USA,Chicago,14,Classic Cotton T-Shirt,Apparel,UrbanStyle,3,24.99,74.97
+66,28,2025-01-24 00:00:00,Pending,632.95,3,Liam Williams,liam.williams3@example.com,USA,Chicago,16,Lightweight Running Jacket,Apparel,ActiveWear,4,74.5,298.0
+67,28,2025-01-24 00:00:00,Pending,632.95,3,Liam Williams,liam.williams3@example.com,USA,Chicago,7,Wireless Mechanical Keyboard,Electronics,KeyMaster,2,129.99,259.98
+68,29,2025-02-06 00:00:00,Cancelled,975.95,16,Amelia Thomas,amelia.thomas16@example.com,France,Lyon,16,Lightweight Running Jacket,Apparel,ActiveWear,4,74.5,298.0
+69,29,2025-02-06 00:00:00,Cancelled,975.95,16,Amelia Thomas,amelia.thomas16@example.com,France,Lyon,11,Portable Bluetooth Speaker,Audio,SoundBass,1,79.95,79.95
+70,29,2025-02-06 00:00:00,Cancelled,975.95,16,Amelia Thomas,amelia.thomas16@example.com,France,Lyon,12,Studio Monitor Speakers,Audio,AcousticPro,2,299.0,598.0
+71,30,2025-02-20 00:00:00,Cancelled,702.98,3,Liam Williams,liam.williams3@example.com,USA,Chicago,22,High-Speed Power Blender,Home & Kitchen,KitchenChef,3,129.5,388.5
+72,30,2025-02-20 00:00:00,Cancelled,702.98,3,Liam Williams,liam.williams3@example.com,USA,Chicago,27,Memory Foam Mattress Topper,Home & Kitchen,ComfortSleep,2,119.99,239.98
+73,30,2025-02-20 00:00:00,Cancelled,702.98,3,Liam Williams,liam.williams3@example.com,USA,Chicago,16,Lightweight Running Jacket,Apparel,ActiveWear,1,74.5,74.5
+74,31,2025-03-10 00:00:00,Cancelled,4953.98,18,Harper Moore,harper.moore18@example.com,Australia,Melbourne,25,Robot Vacuum Cleaner,Home & Kitchen,CleanHome,2,279.99,559.98
+75,31,2025-03-10 00:00:00,Cancelled,4953.98,18,Harper Moore,harper.moore18@example.com,Australia,Melbourne,3,Smartphone X Pro,Electronics,MobileOne,2,999.0,1998.0
+76,31,2025-03-10 00:00:00,Cancelled,4953.98,18,Harper Moore,harper.moore18@example.com,Australia,Melbourne,31,Foldable Treadmill,Fitness,IronFit,4,599.0,2396.0
+77,32,2025-03-23 00:00:00,Delivered,259.96,5,Noah Jones,noah.jones5@example.com,USA,Seattle,23,Air Fryer Max 5.8-Quart,Home & Kitchen,KitchenChef,2,99.99,199.98
+78,32,2025-03-23 00:00:00,Delivered,259.96,5,Noah Jones,noah.jones5@example.com,USA,Seattle,20,Leather Casual Belt,Apparel,UrbanStyle,2,29.99,59.98
+79,33,2025-04-06 00:00:00,Shipped,3867.97,22,Abigail Perez,abigail.perez22@example.com,India,Bangalore,2,UltraSlim 13 Laptop,Electronics,TechCorp,4,899.5,3598.0
+80,33,2025-04-06 00:00:00,Shipped,3867.97,22,Abigail Perez,abigail.perez22@example.com,India,Bangalore,13,Gaming Headset 7.1 Surround,Audio,AcousticPro,3,89.99,269.97
+81,34,2025-04-18 00:00:00,Delivered,2054.94,18,Harper Moore,harper.moore18@example.com,Australia,Melbourne,18,Performance Athletic Shorts,Apparel,ActiveWear,3,34.99,104.97
+82,34,2025-04-18 00:00:00,Delivered,2054.94,18,Harper Moore,harper.moore18@example.com,Australia,Melbourne,5,"4K Ultra HD Smart TV 55""",Electronics,VisionMax,3,649.99,1949.97
+83,35,2025-05-05 00:00:00,Processing,197.96,9,Mason Rodriguez,mason.rodriguez9@example.com,UK,London,33,Hydration Sports Water Bottle,Fitness,ZenFlow,3,15.99,47.97
+84,35,2025-05-05 00:00:00,Processing,197.96,9,Mason Rodriguez,mason.rodriguez9@example.com,UK,London,26,HEPA Air Purifier,Home & Kitchen,CleanHome,1,149.99,149.99
+85,36,2025-05-18 00:00:00,Shipped,588.96,20,Evelyn Martin,evelyn.martin20@example.com,Japan,Osaka,8,Ergonomic Wireless Mouse,Electronics,KeyMaster,3,49.99,149.97
+86,36,2025-05-18 00:00:00,Shipped,588.96,20,Evelyn Martin,evelyn.martin20@example.com,Japan,Osaka,17,Waterproof Hiking Boots,Apparel,ActiveWear,1,139.99,139.99
+87,36,2025-05-18 00:00:00,Shipped,588.96,20,Evelyn Martin,evelyn.martin20@example.com,Japan,Osaka,12,Studio Monitor Speakers,Audio,AcousticPro,1,299.0,299.0
+88,37,2025-05-31 00:00:00,Processing,999.93,7,Ethan Miller,ethan.miller7@example.com,Canada,Vancouver,28,Adjustable Dumbbell Set,Fitness,IronFit,3,199.99,599.97
+89,37,2025-05-31 00:00:00,Processing,999.93,7,Ethan Miller,ethan.miller7@example.com,Canada,Vancouver,23,Air Fryer Max 5.8-Quart,Home & Kitchen,KitchenChef,4,99.99,399.96
+90,38,2025-06-15 00:00:00,Pending,163.94,25,Michael Harris,michael.harris25@example.com,USA,Los Angeles,33,Hydration Sports Water Bottle,Fitness,ZenFlow,4,15.99,63.96
+91,38,2025-06-15 00:00:00,Pending,163.94,25,Michael Harris,michael.harris25@example.com,USA,Los Angeles,8,Ergonomic Wireless Mouse,Electronics,KeyMaster,2,49.99,99.98
+92,39,2025-06-28 00:00:00,Delivered,1558.96,23,Jacob Thompson,jacob.thompson23@example.com,India,Delhi,17,Waterproof Hiking Boots,Apparel,ActiveWear,4,139.99,559.96
+93,39,2025-06-28 00:00:00,Delivered,1558.96,23,Jacob Thompson,jacob.thompson23@example.com,India,Delhi,3,Smartphone X Pro,Electronics,MobileOne,1,999.0,999.0
+94,40,2025-07-11 00:00:00,Delivered,567.0,23,Jacob Thompson,jacob.thompson23@example.com,India,Delhi,34,Genuine Leather Wallet,Accessories,LuxeCraft,2,45.0,90.0
+95,40,2025-07-11 00:00:00,Delivered,567.0,23,Jacob Thompson,jacob.thompson23@example.com,India,Delhi,35,Minimalist Wrist Watch,Accessories,ChronoTime,3,159.0,477.0
+96,41,2025-07-24 00:00:00,Pending,2549.94,13,Alexander Gonzalez,alexander.gonzalez13@example.com,Germany,Munich,28,Adjustable Dumbbell Set,Fitness,IronFit,3,199.99,599.97
+97,41,2025-07-24 00:00:00,Pending,2549.94,13,Alexander Gonzalez,alexander.gonzalez13@example.com,Germany,Munich,5,"4K Ultra HD Smart TV 55""",Electronics,VisionMax,3,649.99,1949.97
+98,42,2025-08-07 00:00:00,Delivered,317.9,21,Oliver Lee,oliver.lee21@example.com,India,Mumbai,8,Ergonomic Wireless Mouse,Electronics,KeyMaster,3,49.99,149.97
+99,42,2025-08-07 00:00:00,Delivered,317.9,21,Oliver Lee,oliver.lee21@example.com,India,Mumbai,20,Leather Casual Belt,Apparel,UrbanStyle,4,29.99,119.96
+100,42,2025-08-07 00:00:00,Delivered,317.9,21,Oliver Lee,oliver.lee21@example.com,India,Mumbai,33,Hydration Sports Water Bottle,Fitness,ZenFlow,3,15.99,47.97
+101,43,2025-08-24 00:00:00,Processing,993.98,15,Benjamin Anderson,benjamin.anderson15@example.com,France,Paris,26,HEPA Air Purifier,Home & Kitchen,CleanHome,2,149.99,299.98
+102,43,2025-08-24 00:00:00,Processing,993.98,15,Benjamin Anderson,benjamin.anderson15@example.com,France,Paris,19,Wool Blend Winter Coat,Apparel,UrbanStyle,2,189.0,378.0
+103,43,2025-08-24 00:00:00,Processing,993.98,15,Benjamin Anderson,benjamin.anderson15@example.com,France,Paris,36,Polarized Sunglasses,Accessories,ChronoTime,4,79.0,316.0
+104,44,2025-09-06 00:00:00,Delivered,1508.93,15,Benjamin Anderson,benjamin.anderson15@example.com,France,Paris,25,Robot Vacuum Cleaner,Home & Kitchen,CleanHome,4,279.99,1119.96
+105,44,2025-09-06 00:00:00,Delivered,1508.93,15,Benjamin Anderson,benjamin.anderson15@example.com,France,Paris,12,Studio Monitor Speakers,Audio,AcousticPro,1,299.0,299.0
+106,44,2025-09-06 00:00:00,Delivered,1508.93,15,Benjamin Anderson,benjamin.anderson15@example.com,France,Paris,20,Leather Casual Belt,Apparel,UrbanStyle,3,29.99,89.97
+107,45,2025-09-17 00:00:00,Delivered,1466.92,8,Ava Davis,ava.davis8@example.com,Canada,Montreal,19,Wool Blend Winter Coat,Apparel,UrbanStyle,3,189.0,567.0
+108,45,2025-09-17 00:00:00,Delivered,1466.92,8,Ava Davis,ava.davis8@example.com,Canada,Montreal,14,Classic Cotton T-Shirt,Apparel,UrbanStyle,4,24.99,99.96
+109,45,2025-09-17 00:00:00,Delivered,1466.92,8,Ava Davis,ava.davis8@example.com,Canada,Montreal,28,Adjustable Dumbbell Set,Fitness,IronFit,4,199.99,799.96
+110,46,2025-10-01 00:00:00,Delivered,185.93,3,Liam Williams,liam.williams3@example.com,USA,Chicago,29,Non-Slip Yoga Mat 6mm,Fitness,ZenFlow,4,29.99,119.96
+111,46,2025-10-01 00:00:00,Delivered,185.93,3,Liam Williams,liam.williams3@example.com,USA,Chicago,14,Classic Cotton T-Shirt,Apparel,UrbanStyle,2,24.99,49.98
+112,46,2025-10-01 00:00:00,Delivered,185.93,3,Liam Williams,liam.williams3@example.com,USA,Chicago,33,Hydration Sports Water Bottle,Fitness,ZenFlow,1,15.99,15.99
+113,47,2025-10-15 00:00:00,Processing,582.99,1,James Smith,james.smith1@example.com,USA,New York,19,Wool Blend Winter Coat,Apparel,UrbanStyle,3,189.0,567.0
+114,47,2025-10-15 00:00:00,Processing,582.99,1,James Smith,james.smith1@example.com,USA,New York,33,Hydration Sports Water Bottle,Fitness,ZenFlow,1,15.99,15.99
+115,48,2025-10-30 00:00:00,Delivered,208.98,18,Harper Moore,harper.moore18@example.com,Australia,Melbourne,16,Lightweight Running Jacket,Apparel,ActiveWear,2,74.5,149.0
+116,48,2025-10-30 00:00:00,Delivered,208.98,18,Harper Moore,harper.moore18@example.com,Australia,Melbourne,20,Leather Casual Belt,Apparel,UrbanStyle,2,29.99,59.98
+117,49,2025-11-17 00:00:00,Delivered,4836.98,19,Henry Jackson,henry.jackson19@example.com,Japan,Tokyo,10,True Wireless Earbuds,Audio,SoundBass,2,119.99,239.98
+118,49,2025-11-17 00:00:00,Delivered,4836.98,19,Henry Jackson,henry.jackson19@example.com,Japan,Tokyo,2,UltraSlim 13 Laptop,Electronics,TechCorp,4,899.5,3598.0
+119,49,2025-11-17 00:00:00,Delivered,4836.98,19,Henry Jackson,henry.jackson19@example.com,Japan,Tokyo,3,Smartphone X Pro,Electronics,MobileOne,1,999.0,999.0
+120,50,2025-11-27 00:00:00,Delivered,619.94,1,James Smith,james.smith1@example.com,USA,New York,30,Smart Fitness Tracker Band,Fitness,PulseTech,2,69.99,139.98
+121,50,2025-11-27 00:00:00,Delivered,619.94,1,James Smith,james.smith1@example.com,USA,New York,27,Memory Foam Mattress Topper,Home & Kitchen,ComfortSleep,4,119.99,479.96
+122,51,2025-12-15 00:00:00,Pending,264.47,23,Jacob Thompson,jacob.thompson23@example.com,India,Delhi,32,Resistance Bands Set,Fitness,ZenFlow,2,19.99,39.98
+123,51,2025-12-15 00:00:00,Pending,264.47,23,Jacob Thompson,jacob.thompson23@example.com,India,Delhi,26,HEPA Air Purifier,Home & Kitchen,CleanHome,1,149.99,149.99
+124,51,2025-12-15 00:00:00,Pending,264.47,23,Jacob Thompson,jacob.thompson23@example.com,India,Delhi,16,Lightweight Running Jacket,Apparel,ActiveWear,1,74.5,74.5
+125,52,2025-12-27 00:00:00,Delivered,1457.95,2,Sophia Johnson,sophia.johnson2@example.com,USA,Los Angeles,28,Adjustable Dumbbell Set,Fitness,IronFit,4,199.99,799.96
+126,52,2025-12-27 00:00:00,Delivered,1457.95,2,Sophia Johnson,sophia.johnson2@example.com,USA,Los Angeles,15,Slim-Fit Denim Jeans,Apparel,UrbanStyle,1,59.99,59.99
+127,52,2025-12-27 00:00:00,Delivered,1457.95,2,Sophia Johnson,sophia.johnson2@example.com,USA,Los Angeles,12,Studio Monitor Speakers,Audio,AcousticPro,2,299.0,598.0
+128,53,2026-01-11 00:00:00,Delivered,1409.89,3,Liam Williams,liam.williams3@example.com,USA,Chicago,8,Ergonomic Wireless Mouse,Electronics,KeyMaster,4,49.99,199.96
+129,53,2026-01-11 00:00:00,Delivered,1409.89,3,Liam Williams,liam.williams3@example.com,USA,Chicago,30,Smart Fitness Tracker Band,Fitness,PulseTech,3,69.99,209.97
+130,53,2026-01-11 00:00:00,Delivered,1409.89,3,Liam Williams,liam.williams3@example.com,USA,Chicago,9,Noise-Canceling Headphones,Audio,SoundBass,4,249.99,999.96
+131,54,2026-01-21 00:00:00,Delivered,779.94,11,William Hernandez,william.hernandez11@example.com,UK,Edinburgh,33,Hydration Sports Water Bottle,Fitness,ZenFlow,4,15.99,63.96
+132,54,2026-01-21 00:00:00,Delivered,779.94,11,William Hernandez,william.hernandez11@example.com,UK,Edinburgh,28,Adjustable Dumbbell Set,Fitness,IronFit,2,199.99,399.98
+133,54,2026-01-21 00:00:00,Delivered,779.94,11,William Hernandez,william.hernandez11@example.com,UK,Edinburgh,36,Polarized Sunglasses,Accessories,ChronoTime,4,79.0,316.0
+134,55,2026-02-07 00:00:00,Delivered,798.93,17,Lucas Taylor,lucas.taylor17@example.com,Australia,Sydney,29,Non-Slip Yoga Mat 6mm,Fitness,ZenFlow,3,29.99,89.97
+135,55,2026-02-07 00:00:00,Delivered,798.93,17,Lucas Taylor,lucas.taylor17@example.com,Australia,Sydney,17,Waterproof Hiking Boots,Apparel,ActiveWear,4,139.99,559.96
+136,55,2026-02-07 00:00:00,Delivered,798.93,17,Lucas Taylor,lucas.taylor17@example.com,Australia,Sydney,16,Lightweight Running Jacket,Apparel,ActiveWear,2,74.5,149.0
+137,56,2026-02-21 00:00:00,Pending,2114.92,9,Mason Rodriguez,mason.rodriguez9@example.com,UK,London,18,Performance Athletic Shorts,Apparel,ActiveWear,3,34.99,104.97
+138,56,2026-02-21 00:00:00,Pending,2114.92,9,Mason Rodriguez,mason.rodriguez9@example.com,UK,London,29,Non-Slip Yoga Mat 6mm,Fitness,ZenFlow,2,29.99,59.98
+139,56,2026-02-21 00:00:00,Pending,2114.92,9,Mason Rodriguez,mason.rodriguez9@example.com,UK,London,5,"4K Ultra HD Smart TV 55""",Electronics,VisionMax,3,649.99,1949.97
+140,57,2026-03-08 00:00:00,Delivered,1347.48,16,Amelia Thomas,amelia.thomas16@example.com,France,Lyon,22,High-Speed Power Blender,Home & Kitchen,KitchenChef,1,129.5,129.5
+141,57,2026-03-08 00:00:00,Delivered,1347.48,16,Amelia Thomas,amelia.thomas16@example.com,France,Lyon,21,Automatic Espresso Machine,Home & Kitchen,KitchenChef,2,449.99,899.98
+142,57,2026-03-08 00:00:00,Delivered,1347.48,16,Amelia Thomas,amelia.thomas16@example.com,France,Lyon,35,Minimalist Wrist Watch,Accessories,ChronoTime,2,159.0,318.0
+143,58,2026-03-21 00:00:00,Delivered,679.96,18,Harper Moore,harper.moore18@example.com,Australia,Melbourne,15,Slim-Fit Denim Jeans,Apparel,UrbanStyle,2,59.99,119.98
+144,58,2026-03-21 00:00:00,Delivered,679.96,18,Harper Moore,harper.moore18@example.com,Australia,Melbourne,25,Robot Vacuum Cleaner,Home & Kitchen,CleanHome,2,279.99,559.98
+145,59,2026-04-05 00:00:00,Processing,3209.42,24,Emily White,emily.white24@example.com,USA,New York,5,"4K Ultra HD Smart TV 55""",Electronics,VisionMax,4,649.99,2599.96
+146,59,2026-04-05 00:00:00,Processing,3209.42,24,Emily White,emily.white24@example.com,USA,New York,27,Memory Foam Mattress Topper,Home & Kitchen,ComfortSleep,4,119.99,479.96
+147,59,2026-04-05 00:00:00,Processing,3209.42,24,Emily White,emily.white24@example.com,USA,New York,22,High-Speed Power Blender,Home & Kitchen,KitchenChef,1,129.5,129.5
+148,60,2026-04-17 00:00:00,Shipped,1624.91,19,Henry Jackson,henry.jackson19@example.com,Japan,Tokyo,14,Classic Cotton T-Shirt,Apparel,UrbanStyle,1,24.99,24.99
+149,60,2026-04-17 00:00:00,Shipped,1624.91,19,Henry Jackson,henry.jackson19@example.com,Japan,Tokyo,27,Memory Foam Mattress Topper,Home & Kitchen,ComfortSleep,4,119.99,479.96
+150,60,2026-04-17 00:00:00,Shipped,1624.91,19,Henry Jackson,henry.jackson19@example.com,Japan,Tokyo,25,Robot Vacuum Cleaner,Home & Kitchen,CleanHome,4,279.99,1119.96
